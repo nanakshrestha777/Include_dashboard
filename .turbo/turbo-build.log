@@ -1,0 +1,531 @@
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+assets by status 3.48 MiB [1m[32m[cached][39m[22m 64 assets
+orphan modules 14.1 MiB [1m[33m[orphan][39m[22m 3593 modules
+runtime modules 44.2 KiB 28 modules
+built modules 8.18 MiB (javascript) 420 bytes (share-init) 420 bytes (consume-shared) [1m[33m[built][39m[22m
+  modules by path [1m../../node_modules/[39m[22m 7.52 MiB 360 modules
+  modules by path [1m./[39m[22m 441 KiB
+    optional modules 111 KiB [1m[33m[optional][39m[22m 39 modules
+    javascript modules 330 KiB 12 modules
+  provide-module modules 420 bytes 10 modules
+  consume-shared-module modules 420 bytes 10 modules
+  modules by path [1m../esm-patient-common-lib/src/[39m[22m 235 KiB
+    [1m../esm-patient-common-lib/src/index.ts + 40 modules[39m[22m 90.8 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    ../../node_modules/@openmrs/webpack-config/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!../../node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]![1m../esm-patient-common-lib/src/dashboards/dashboard-extension.scss[39m[22m 14.2 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 5 modules
+  [1mcontainer entry[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-emr-api/dist/location.js[39m[22m [1m[32m2:0-52[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Package path ./operators/index.js is not exported from package C:\Users\LENOVO\Desktop\sunyaEk_P1\New folder\openmrs-esm-patient-chart\node_modules\rxjs (see exports field in C:\Users\LENOVO\Desktop\sunyaEk_P1\New folder\openmrs-esm-patient-chart\node_modules\rxjs\package.json)[39m[22m
+ @ ../../node_modules/@openmrs/esm-emr-api/dist/index.js 3:0-30 3:0-30
+ @ ../../node_modules/@openmrs/esm-framework/src/internal.ts 4:0-37 4:0-37
+ @ consume shared module (default) @openmrs/esm-framework@^6 (singleton) (fallback: ../../node_modules/@openmrs/esm-framework/src/internal.ts)
+ @ ./src/index.ts 53:0-149 69:4-28 71:27-38 73:4-28 75:29-40 77:4-22 79:27-43 80:24-40 81:26-42 82:32-48 83:39-55 85:0-16 88:24-41 96:56-73
+ @ container entry
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-emr-api/dist/visit-type.js[39m[22m [1m[32m2:0-52[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Package path ./operators/index.js is not exported from package C:\Users\LENOVO\Desktop\sunyaEk_P1\New folder\openmrs-esm-patient-chart\node_modules\rxjs (see exports field in C:\Users\LENOVO\Desktop\sunyaEk_P1\New folder\openmrs-esm-patient-chart\node_modules\rxjs\package.json)[39m[22m
+ @ ../../node_modules/@openmrs/esm-emr-api/dist/index.js 5:0-32 5:0-32
+ @ ../../node_modules/@openmrs/esm-framework/src/internal.ts 4:0-37 4:0-37
+ @ consume shared module (default) @openmrs/esm-framework@^6 (singleton) (fallback: ../../node_modules/@openmrs/esm-framework/src/internal.ts)
+ @ ./src/index.ts 53:0-149 69:4-28 71:27-38 73:4-28 75:29-40 77:4-22 79:27-43 80:24-40 81:26-42 82:32-48 83:39-55 85:0-16 88:24-41 96:56-73
+ @ container entry
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-patient-common-lib/src/cards/card-header.component.tsx:4:20[39m[22m
+[90mTS2307: [39mCannot find module './card-header.scss' or its corresponding type declarations.
+  [0m [90m 2 |[39m [36mimport[39m classNames [36mfrom[39m [32m'classnames'[39m[33m;[39m
+   [90m 3 |[39m [36mimport[39m { useLayoutType } [36mfrom[39m [32m'@openmrs/esm-framework'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 4 |[39m [36mimport[39m styles [36mfrom[39m [32m'./card-header.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 5 |[39m
+   [90m 6 |[39m [36minterface[39m [33mCardHeaderProps[39m {
+   [90m 7 |[39m   title[33m:[39m string[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-patient-common-lib/src/dashboards/DashboardExtension.tsx:7:20[39m[22m
+[90mTS2307: [39mCannot find module './dashboard-extension.scss' or its corresponding type declarations.
+  [0m [90m  5 |[39m [36mimport[39m { useLocation } [36mfrom[39m [32m'react-router-dom'[39m[33m;[39m
+   [90m  6 |[39m [36mimport[39m { [33mConfigurableLink[39m[33m,[39m [33mMaybeIcon[39m } [36mfrom[39m [32m'@openmrs/esm-framework'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m  7 |[39m [36mimport[39m styles [36mfrom[39m [32m'./dashboard-extension.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m  8 |[39m
+   [90m  9 |[39m [36mexport[39m [36minterface[39m [33mDashboardExtensionProps[39m {
+   [90m 10 |[39m   path[33m:[39m string[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-patient-common-lib/src/empty-state/empty-state.component.tsx:6:20[39m[22m
+[90mTS2307: [39mCannot find module './empty-state.scss' or its corresponding type declarations.
+  [0m [90m 4 |[39m [36mimport[39m { [33mEmptyDataIllustration[39m } [36mfrom[39m [32m'./empty-data-illustration.component'[39m[33m;[39m
+   [90m 5 |[39m [36mimport[39m { useLayoutType } [36mfrom[39m [32m'@openmrs/esm-framework'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m styles [36mfrom[39m [32m'./empty-state.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 7 |[39m
+   [90m 8 |[39m [36mexport[39m [36minterface[39m [33mEmptyStateProps[39m {
+   [90m 9 |[39m   displayText[33m:[39m string[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-patient-common-lib/src/error-state/error-state.component.tsx:5:20[39m[22m
+[90mTS2307: [39mCannot find module './error-state.scss' or its corresponding type declarations.
+  [0m [90m 3 |[39m [36mimport[39m { useTranslation } [36mfrom[39m [32m'react-i18next'[39m[33m;[39m
+   [90m 4 |[39m [36mimport[39m { useLayoutType } [36mfrom[39m [32m'@openmrs/esm-framework'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m styles [36mfrom[39m [32m'./error-state.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 6 |[39m
+   [90m 7 |[39m [36mexport[39m [36minterface[39m [33mErrorStateProps[39m {
+   [90m 8 |[39m   error[33m:[39m any[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-patient-common-lib/src/pagination/pagination.component.tsx:6:20[39m[22m
+[90mTS2307: [39mCannot find module './pagination.scss' or its corresponding type declarations.
+  [0m [90m 4 |[39m [36mimport[39m { [33mConfigurableLink[39m[33m,[39m useLayoutType } [36mfrom[39m [32m'@openmrs/esm-framework'[39m[33m;[39m
+   [90m 5 |[39m [36mimport[39m { usePaginationInfo } [36mfrom[39m [32m'./usePaginationInfo'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m styles [36mfrom[39m [32m'./pagination.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 7 |[39m
+   [90m 8 |[39m [36minterface[39m [33mPatientChartPaginationProps[39m {
+   [90m 9 |[39m   currentItems[33m:[39m number[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/custom-overflow-menu/custom-overflow-menu.component.tsx:5:20[39m[22m
+[90mTS2307: [39mCannot find module './custom-overflow-menu.module.scss' or its corresponding type declarations.
+  [0m [90m 3 |[39m [36mimport[39m classNames [36mfrom[39m [32m'classnames'[39m[33m;[39m
+   [90m 4 |[39m [36mimport[39m { useLayoutType[33m,[39m useOnClickOutside } [36mfrom[39m [32m'@openmrs/esm-react-utils'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m styles [36mfrom[39m [32m'./custom-overflow-menu.module.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 6 |[39m
+   [90m 7 |[39m [36minterface[39m [33mCustomOverflowMenuProps[39m {
+   [90m 8 |[39m   menuTitle[33m:[39m [33mReact[39m[33m.[39m[33mReactNode[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/dashboard-extension/index.tsx:7:20[39m[22m
+[90mTS2307: [39mCannot find module './dashboard.module.scss' or its corresponding type declarations.
+  [0m [90m  5 |[39m [36mimport[39m { useLocation } [36mfrom[39m [32m'react-router-dom'[39m[33m;[39m
+   [90m  6 |[39m [36mimport[39m { [33mConfigurableLink[39m[33m,[39m [33mMaybeIcon[39m } [36mfrom[39m [32m'@openmrs/esm-framework'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m  7 |[39m [36mimport[39m styles [36mfrom[39m [32m'./dashboard.module.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m  8 |[39m
+   [90m  9 |[39m [36mexport[39m [36minterface[39m [33mDashboardExtensionProps[39m {
+   [90m 10 |[39m   path[33m:[39m string[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/datepicker/auto-close-dialog.component.tsx:4:20[39m[22m
+[90mTS2307: [39mCannot find module './datepicker.module.scss' or its corresponding type declarations.
+  [0m [90m 2 |[39m [36mimport[39m { [33mDatePickerStateContext[39m[33m,[39m [33mDateRangePickerStateContext[39m[33m,[39m [33mDialog[39m } [36mfrom[39m [32m'react-aria-components'[39m[33m;[39m
+   [90m 3 |[39m [36mimport[39m { useOnClickOutside } [36mfrom[39m [32m'@openmrs/esm-framework'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 4 |[39m [36mimport[39m styles [36mfrom[39m [32m'./datepicker.module.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 5 |[39m
+   [90m 6 |[39m [36minterface[39m [33mAutoCloseDialogProps[39m {
+   [90m 7 |[39m   children[33m:[39m [33mReact[39m[33m.[39m[33mReactNode[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/datepicker/date-range/date-range-picker.component.tsx:20:20[39m[22m
+[90mTS2307: [39mCannot find module './date-range-picker.module.scss' or its corresponding type declarations.
+  [0m [90m 18 |[39m } [36mfrom[39m [32m'react-aria-components'[39m[33m;[39m
+   [90m 19 |[39m [36mimport[39m { [33mDateSegment[39m } [36mfrom[39m [32m'../DateSegment'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 20 |[39m [36mimport[39m styles [36mfrom[39m [32m'./date-range-picker.module.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 21 |[39m [36mimport[39m { [33mMonthYear[39m } [36mfrom[39m [32m'../MonthYear'[39m[33m;[39m
+   [90m 22 |[39m [36mimport[39m { [33mOpenmrsIntlLocaleContext[39m } [36mfrom[39m [32m'../locale-context'[39m[33m;[39m
+   [90m 23 |[39m [36mimport[39m { type [33mDateInputValue[39m[33m,[39m [33mI18nWrapper[39m } [36mfrom[39m [32m'../OpenmrsDatePicker'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/datepicker/OpenmrsDatePicker.tsx:38:20[39m[22m
+[90mTS2307: [39mCannot find module './datepicker.module.scss' or its corresponding type declarations.
+  [0m [90m 36 |[39m [36mimport[39m { [33mDateSegment[39m } [36mfrom[39m [32m'./DateSegment'[39m[33m;[39m
+   [90m 37 |[39m [36mimport[39m { [33mAutoCloseDialog[39m } [36mfrom[39m [32m'./auto-close-dialog.component'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 38 |[39m [36mimport[39m styles [36mfrom[39m [32m'./datepicker.module.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 39 |[39m
+   [90m 40 |[39m [90m/** A type for any of the acceptable date formats */[39m
+   [90m 41 |[39m [36mexport[39m type [33mDateInputValue[39m [33m=[39m [33mCalendarDate[39m [33m|[39m [33mCalendarDateTime[39m [33m|[39m [33mZonedDateTime[39m [33m|[39m [33mDayjsConfigType[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/error-state/error-state.component.tsx:5:20[39m[22m
+[90mTS2307: [39mCannot find module './error-state.module.scss' or its corresponding type declarations.
+  [0m [90m 3 |[39m [36mimport[39m { getCoreTranslation } [36mfrom[39m [32m'@openmrs/esm-translations'[39m[33m;[39m
+   [90m 4 |[39m [36mimport[39m { useLayoutType } [36mfrom[39m [32m'@openmrs/esm-react-utils'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m styles [36mfrom[39m [32m'./error-state.module.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 6 |[39m
+   [90m 7 |[39m [36mexport[39m [36minterface[39m [33mErrorStateProps[39m {
+   [90m 8 |[39m   error[33m:[39m any[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/icons/icons.tsx:5:19[39m[22m
+[90mTS2307: [39mCannot find module './icons.module.scss' or its corresponding type declarations.
+  [0m [90m 3 |[39m [36mimport[39m classNames[33m,[39m { type [33mArgument[39m } [36mfrom[39m [32m'classnames'[39m[33m;[39m
+   [90m 4 |[39m [36mimport[39m { [33mRenderIfValueIsTruthy[39m } [36mfrom[39m [32m'@openmrs/esm-react-utils'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m style [36mfrom[39m [32m'./icons.module.scss'[39m[33m;[39m
+   [90m   |[39m                   [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 6 |[39m
+   [90m 7 |[39m [36mexport[39m type [33mIconProps[39m [33m=[39m {
+   [90m 8 |[39m   className[33m?[39m[33m:[39m [33mArgument[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/left-nav/index.tsx:11:20[39m[22m
+[90mTS2307: [39mCannot find module './left-nav.module.scss' or its corresponding type declarations.
+  [0m [90m  9 |[39m   [33mRenderIfValueIsTruthy[39m[33m,[39m
+   [90m 10 |[39m } [36mfrom[39m [32m'@openmrs/esm-react-utils'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 11 |[39m [36mimport[39m styles [36mfrom[39m [32m'./left-nav.module.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 12 |[39m
+   [90m 13 |[39m [90m/**[39m
+   [90m 14 |[39m [90m * Extended props for the LeftNavMenu component[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/location-picker/location-picker.component.tsx:6:20[39m[22m
+[90mTS2307: [39mCannot find module './location-picker.module.scss' or its corresponding type declarations.
+  [0m [90m 4 |[39m [36mimport[39m { [33mInlineLoading[39m[33m,[39m [33mRadioButton[39m[33m,[39m [33mRadioButtonGroup[39m[33m,[39m [33mRadioButtonSkeleton[39m[33m,[39m [33mSearch[39m } [36mfrom[39m [32m'@carbon/react'[39m[33m;[39m
+   [90m 5 |[39m [36mimport[39m { useLocationByUuid[33m,[39m useLocations } [36mfrom[39m [32m'./location-picker.resource'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m styles [36mfrom[39m [32m'./location-picker.module.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 7 |[39m
+   [90m 8 |[39m [36minterface[39m [33mLocationPickerProps[39m {
+   [90m 9 |[39m   selectedLocationUuid[33m?[39m[33m:[39m string[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/page-header/page-header.component.tsx:6:20[39m[22m
+[90mTS2307: [39mCannot find module './page-header.module.scss' or its corresponding type declarations.
+  [0m [90m 4 |[39m [36mimport[39m { getConfig } [36mfrom[39m [32m'@openmrs/esm-config'[39m[33m;[39m
+   [90m 5 |[39m [36mimport[39m { type [33mStyleguideConfigObject[39m } [36mfrom[39m [32m'../config-schema'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m styles [36mfrom[39m [32m'./page-header.module.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 7 |[39m [36mimport[39m { type [33mCoreTranslationKey[39m[33m,[39m getCoreTranslation } [36mfrom[39m [32m'@openmrs/esm-translations'[39m[33m;[39m
+   [90m 8 |[39m
+   [90m 9 |[39m [36mexport[39m [36minterface[39m [33mPageHeaderContentProps[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/patient-banner/actions-menu/patient-banner-actions-menu.component.tsx:7:20[39m[22m
+[90mTS2307: [39mCannot find module './patient-banner-actions-menu.module.scss' or its corresponding type declarations.
+  [0m [90m  5 |[39m [36mimport[39m { getCoreTranslation } [36mfrom[39m [32m'@openmrs/esm-translations'[39m[33m;[39m
+   [90m  6 |[39m [36mimport[39m { [33mCustomOverflowMenu[39m } [36mfrom[39m [32m'../../custom-overflow-menu/custom-overflow-menu.component'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m  7 |[39m [36mimport[39m styles [36mfrom[39m [32m'./patient-banner-actions-menu.module.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m  8 |[39m
+   [90m  9 |[39m [36mexport[39m [36minterface[39m [33mPatientBannerActionsMenuProps[39m {
+   [90m 10 |[39m   patient[33m:[39m fhir[33m.[39m[33mPatient[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/patient-banner/contact-details/patient-banner-contact-details.component.tsx:11:20[39m[22m
+[90mTS2307: [39mCannot find module './patient-banner-contact-details.module.scss' or its corresponding type declarations.
+  [0m [90m  9 |[39m [36mimport[39m { usePatientListsForPatient } [36mfrom[39m [32m'./usePatientListsForPatient'[39m[33m;[39m
+   [90m 10 |[39m [36mimport[39m { useRelationships } [36mfrom[39m [32m'./useRelationships'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 11 |[39m [36mimport[39m styles [36mfrom[39m [32m'./patient-banner-contact-details.module.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 12 |[39m
+   [90m 13 |[39m [36minterface[39m [33mContactDetailsProps[39m {
+   [90m 14 |[39m   patientId[33m:[39m string[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/patient-banner/patient-info/patient-banner-patient-identifiers.component.tsx:6:20[39m[22m
+[90mTS2307: [39mCannot find module './patient-banner-patient-info.module.scss' or its corresponding type declarations.
+  [0m [90m 4 |[39m [36mimport[39m { useConfig[33m,[39m usePrimaryIdentifierCode } [36mfrom[39m [32m'@openmrs/esm-react-utils'[39m[33m;[39m
+   [90m 5 |[39m [36mimport[39m { type [33mStyleguideConfigObject[39m } [36mfrom[39m [32m'../../config-schema'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m styles [36mfrom[39m [32m'./patient-banner-patient-info.module.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 7 |[39m
+   [90m 8 |[39m [36minterface[39m [33mIdentifiersProps[39m {
+   [90m 9 |[39m   showIdentifierLabel[33m:[39m boolean[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/patient-banner/patient-info/patient-banner-patient-info.component.tsx:9:20[39m[22m
+[90mTS2307: [39mCannot find module './patient-banner-patient-info.module.scss' or its corresponding type declarations.
+  [0m [90m  7 |[39m [36mimport[39m { [33mGenderFemaleIcon[39m[33m,[39m [33mGenderMaleIcon[39m[33m,[39m [33mGenderOtherIcon[39m[33m,[39m [33mGenderUnknownIcon[39m } [36mfrom[39m [32m'../../icons'[39m[33m;[39m
+   [90m  8 |[39m [36mimport[39m [33mPatientBannerPatientIdentifiers[39m [36mfrom[39m [32m'./patient-banner-patient-identifiers.component'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m styles [36mfrom[39m [32m'./patient-banner-patient-info.module.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 10 |[39m
+   [90m 11 |[39m [36minterface[39m [33mPatientBannerPatientInfoProps[39m {
+   [90m 12 |[39m   patient[33m:[39m fhir[33m.[39m[33mPatient[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/patient-photo/patient-photo.component.tsx:9:20[39m[22m
+[90mTS2307: [39mCannot find module './patient-photo.module.scss' or its corresponding type declarations.
+  [0m [90m  7 |[39m [36mimport[39m { usePatientPhoto } [36mfrom[39m [32m'./usePatientPhoto'[39m[33m;[39m
+   [90m  8 |[39m [36mimport[39m [33mPlaceholderIcon[39m [36mfrom[39m [32m'./placeholder-icon.component'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m styles [36mfrom[39m [32m'./patient-photo.module.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 10 |[39m
+   [90m 11 |[39m [36mexport[39m [36minterface[39m [33mPatientPhotoProps[39m {
+   [90m 12 |[39m   patientName[33m:[39m string[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/pictograms/pictograms.tsx:5:19[39m[22m
+[90mTS2307: [39mCannot find module './pictograms.module.scss' or its corresponding type declarations.
+  [0m [90m 3 |[39m [36mimport[39m classNames[33m,[39m { type [33mArgument[39m } [36mfrom[39m [32m'classnames'[39m[33m;[39m
+   [90m 4 |[39m [36mimport[39m { [33mRenderIfValueIsTruthy[39m } [36mfrom[39m [32m'@openmrs/esm-react-utils'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m style [36mfrom[39m [32m'./pictograms.module.scss'[39m[33m;[39m
+   [90m   |[39m                   [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 6 |[39m
+   [90m 7 |[39m [36mexport[39m type [33mPictogramProps[39m [33m=[39m {
+   [90m 8 |[39m   className[33m?[39m[33m:[39m [33mArgument[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/snackbars/snackbar.component.tsx:5:20[39m[22m
+[90mTS2307: [39mCannot find module './snackbar.module.scss' or its corresponding type declarations.
+  [0m [90m 3 |[39m [36mimport[39m classnames [36mfrom[39m [32m'classnames'[39m[33m;[39m
+   [90m 4 |[39m [36mimport[39m { [33mActionableNotification[39m } [36mfrom[39m [32m'@carbon/react'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m styles [36mfrom[39m [32m'./snackbar.module.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 6 |[39m
+   [90m 7 |[39m [90m// Design documentation for Snackbars https://zeroheight.com/23a080e38/p/683580-notifications/t/468baf[39m
+   [90m 8 |[39m [36mexport[39m [36minterface[39m [33mSnackbarProps[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/workspaces/action-menu-button/action-menu-button.component.tsx:7:20[39m[22m
+[90mTS2307: [39mCannot find module './action-menu-button.module.scss' or its corresponding type declarations.
+  [0m [90m  5 |[39m [36mimport[39m { useLayoutType } [36mfrom[39m [32m'@openmrs/esm-react-utils'[39m[33m;[39m
+   [90m  6 |[39m [36mimport[39m { useWorkspaces } [36mfrom[39m [32m'../workspaces'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m  7 |[39m [36mimport[39m styles [36mfrom[39m [32m'./action-menu-button.module.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m  8 |[39m
+   [90m  9 |[39m [36minterface[39m [33mTagsProps[39m {
+   [90m 10 |[39m   getIcon[33m:[39m (props[33m:[39m object) [33m=>[39m [33mJSX[39m[33m.[39m[33mElement[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/workspaces/container/action-menu.component.tsx:5:20[39m[22m
+[90mTS2307: [39mCannot find module './action-menu.module.scss' or its corresponding type declarations.
+  [0m [90m 3 |[39m [36mimport[39m classNames [36mfrom[39m [32m'classnames'[39m[33m;[39m
+   [90m 4 |[39m [36mimport[39m { [33mComponentContext[39m[33m,[39m [33mExtensionSlot[39m[33m,[39m isDesktop[33m,[39m useLayoutType } [36mfrom[39m [32m'@openmrs/esm-react-utils'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m styles [36mfrom[39m [32m'./action-menu.module.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 6 |[39m
+   [90m 7 |[39m [36mexport[39m [36minterface[39m [33mActionMenuProps[39m {
+   [90m 8 |[39m   isWithinWorkspace[33m?[39m[33m:[39m boolean[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/workspaces/container/workspace-container.component.tsx:13:20[39m[22m
+[90mTS2307: [39mCannot find module './workspace.module.scss' or its corresponding type declarations.
+  [0m [90m 11 |[39m [36mimport[39m { [33mWorkspaceRenderer[39m } [36mfrom[39m [32m'./workspace-renderer.component'[39m[33m;[39m
+   [90m 12 |[39m [36mimport[39m [33mActionMenu[39m [36mfrom[39m [32m'./action-menu.component'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 13 |[39m [36mimport[39m styles [36mfrom[39m [32m'./workspace.module.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 14 |[39m
+   [90m 15 |[39m [36mexport[39m [36minterface[39m [33mWorkspaceContainerProps[39m {
+   [90m 16 |[39m   contextKey[33m:[39m string[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/workspaces/container/workspace-renderer.component.tsx:6:20[39m[22m
+[90mTS2307: [39mCannot find module './workspace.module.scss' or its corresponding type declarations.
+  [0m [90m 4 |[39m [36mimport[39m { [33mInlineLoading[39m } [36mfrom[39m [32m'@carbon/react'[39m[33m;[39m
+   [90m 5 |[39m [36mimport[39m { getCoreTranslation } [36mfrom[39m [32m'@openmrs/esm-translations'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m styles [36mfrom[39m [32m'./workspace.module.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 7 |[39m [36mimport[39m { type [33mOpenWorkspace[39m } [36mfrom[39m [32m'../workspaces'[39m[33m;[39m
+   [90m 8 |[39m [36mimport[39m { useWorkspaceGroupStore } [36mfrom[39m [32m'../workspace-sidebar-store/useWorkspaceGroupStore'[39m[33m;[39m
+   [90m 9 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m../../node_modules/@openmrs/esm-styleguide/src/workspaces/notification/workspace-notification.component.tsx:18:20[39m[22m
+[90mTS2307: [39mCannot find module './workspace-notification.module.scss' or its corresponding type declarations.
+  [0m [90m 16 |[39m   useWorkspaces[33m,[39m
+   [90m 17 |[39m } [36mfrom[39m [32m'../workspaces'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 18 |[39m [36mimport[39m styles [36mfrom[39m [32m'./workspace-notification.module.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 19 |[39m
+   [90m 20 |[39m [36mexport[39m [36minterface[39m [33mWorkspaceNotificationProps[39m {
+   [90m 21 |[39m   contextKey[33m:[39m string[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/biometrics/biometrics-base.component.tsx:14:20[39m[22m
+[90mTS2307: [39mCannot find module './biometrics-base.scss' or its corresponding type declarations.
+  [0m [90m 12 |[39m [36mimport[39m [33mBiometricsChart[39m [36mfrom[39m [32m'./biometrics-chart.component'[39m[33m;[39m
+   [90m 13 |[39m [36mimport[39m [33mPaginatedBiometrics[39m [36mfrom[39m [32m'./paginated-biometrics.component'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 14 |[39m [36mimport[39m styles [36mfrom[39m [32m'./biometrics-base.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 15 |[39m
+   [90m 16 |[39m [36minterface[39m [33mBiometricsBaseProps[39m {
+   [90m 17 |[39m   pageSize[33m:[39m number[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/biometrics/biometrics-chart.component.tsx:9:20[39m[22m
+[90mTS2307: [39mCannot find module './biometrics-chart.scss' or its corresponding type declarations.
+  [0m [90m  7 |[39m [36mimport[39m { type [33mConfigObject[39m } [36mfrom[39m [32m'../config-schema'[39m[33m;[39m
+   [90m  8 |[39m [36mimport[39m { type [33mPatientVitalsAndBiometrics[39m } [36mfrom[39m [32m'../common'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m styles [36mfrom[39m [32m'./biometrics-chart.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 10 |[39m
+   [90m 11 |[39m type [33mBiometricType[39m [33m=[39m [32m'weight'[39m [33m|[39m [32m'height'[39m [33m|[39m [32m'bmi'[39m[33m;[39m
+   [90m 12 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/biometrics/paginated-biometrics.component.tsx:17:20[39m[22m
+[90mTS2307: [39mCannot find module './paginated-biometrics.scss' or its corresponding type declarations.
+  [0m [90m 15 |[39m [36mimport[39m type { [33mBiometricsTableHeader[39m[33m,[39m [33mBiometricsTableRow[39m } [36mfrom[39m [32m'./types'[39m[33m;[39m
+   [90m 16 |[39m [36mimport[39m { [33mVitalsAndBiometricsActionMenu[39m } [36mfrom[39m [32m'../components/action-menu/vitals-biometrics-action-menu.component'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m styles [36mfrom[39m [32m'./paginated-biometrics.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 18 |[39m
+   [90m 19 |[39m [36minterface[39m [33mPaginatedBiometricsProps[39m {
+   [90m 20 |[39m   tableRows[33m:[39m [33mArray[39m[33m<[39m[33mBiometricsTableRow[39m[33m>[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/biometrics/paginated-biometrics.component.tsx:84:9[39m[22m
+[90mTS2322: [39mType '(cellA: any, cellB: any, { key, sortDirection }: { key: string; sortDirection: "ASC" | "DESC" | "NONE"; }) => void' is not assignable to type '(cellA: DataTableCell<any>, cellB: DataTableCell<any>, sortRowOptions: { sortDirection: DataTableSortState; sortStates: Record<DataTableSortState, DataTableSortState>; locale: string; }) => number'.
+  Types of parameters '__2' and 'sortRowOptions' are incompatible.
+    Property 'key' is missing in type '{ sortDirection: DataTableSortState; sortStates: Record<DataTableSortState, DataTableSortState>; locale: string; }' but required in type '{ key: string; sortDirection: "ASC" | "DESC" | "NONE"; }'.
+  [0m [90m 82 |[39m         rows[33m=[39m{paginatedBiometrics}
+   [90m 83 |[39m         size[33m=[39m{isTablet [33m?[39m [32m'lg'[39m [33m:[39m [32m'sm'[39m}
+  [31m[1m>[22m[39m[90m 84 |[39m         sortRow[33m=[39m{handleSorting}
+   [90m    |[39m         [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 85 |[39m         useZebraStyles
+   [90m 86 |[39m       [33m>[39m
+   [90m 87 |[39m         {({ getHeaderProps[33m,[39m getTableProps[33m,[39m headers[33m,[39m rows }) [33m=>[39m ([0m
+
+[1m[31mERROR[39m[22m in [1msrc/biometrics/paginated-biometrics.component.tsx:96:44[39m[22m
+[90mTS2339: [39mProperty 'isSortable' does not exist on type 'DataTableHeader'.
+  [0m [90m 94 |[39m                       {[33m...[39mgetHeaderProps({
+   [90m 95 |[39m                         header[33m,[39m
+  [31m[1m>[22m[39m[90m 96 |[39m                         isSortable[33m:[39m header[33m.[39misSortable[33m,[39m
+   [90m    |[39m                                            [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 97 |[39m                       })}
+   [90m 98 |[39m                     [33m>[39m
+   [90m 99 |[39m                       {header[33m.[39mheader[33m?[39m[33m.[39mcontent [33m?[39m[33m?[39m header[33m.[39mheader}[0m
+
+[1m[31mERROR[39m[22m in [1msrc/biometrics/paginated-biometrics.component.tsx:99:39[39m[22m
+[90mTS2339: [39mProperty 'content' does not exist on type 'ReactNode'.
+  Property 'content' does not exist on type 'string'.
+  [0m [90m  97 |[39m                       })}
+   [90m  98 |[39m                     [33m>[39m
+  [31m[1m>[22m[39m[90m  99 |[39m                       {header[33m.[39mheader[33m?[39m[33m.[39mcontent [33m?[39m[33m?[39m header[33m.[39mheader}
+   [90m     |[39m                                       [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 100 |[39m                     [33m<[39m[33m/[39m[33mTableHeader[39m[33m>[39m
+   [90m 101 |[39m                   ))}
+   [90m 102 |[39m                   [33m<[39m[33mTableHeader[39m aria[33m-[39mlabel[33m=[39m{t([32m'actions'[39m[33m,[39m [32m'Actions'[39m)} [33m/[39m[33m>[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/components/action-menu/vitals-biometrics-action-menu.component.tsx:7:20[39m[22m
+[90mTS2307: [39mCannot find module './vitals-biometrics-action-menu.scss' or its corresponding type declarations.
+  [0m [90m  5 |[39m [36mimport[39m { launchWorkspace[33m,[39m showModal[33m,[39m useLayoutType } [36mfrom[39m [32m'@openmrs/esm-framework'[39m[33m;[39m
+   [90m  6 |[39m [36mimport[39m { patientVitalsBiometricsFormWorkspace } [36mfrom[39m [32m'../../constants'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m  7 |[39m [36mimport[39m styles [36mfrom[39m [32m'./vitals-biometrics-action-menu.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m  8 |[39m
+   [90m  9 |[39m [36minterface[39m [33mVitalsAndBiometricsActionMenuProps[39m {
+   [90m 10 |[39m   encounterUuid[33m:[39m string[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/components/action-menu/vitals-biometrics-action-menu.component.tsx:40:9[39m[22m
+[90mTS2322: [39mType '{ children: Element[]; "aria-label": string; size: "sm" | "lg"; flipped: true; align: string; id: string; }' is not assignable to type 'IntrinsicAttributes & OverflowMenuProps'.
+  Property 'align' does not exist on type 'IntrinsicAttributes & OverflowMenuProps'.
+  [0m [90m 38 |[39m         size[33m=[39m{isTablet [33m?[39m [32m'lg'[39m [33m:[39m [32m'sm'[39m}
+   [90m 39 |[39m         flipped
+  [31m[1m>[22m[39m[90m 40 |[39m         align[33m=[39m[32m"left"[39m
+   [90m    |[39m         [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 41 |[39m         id[33m=[39m{encounterUuid}
+   [90m 42 |[39m       [33m>[39m
+   [90m 43 |[39m         [33m<[39m[33mOverflowMenuItem[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/components/weight-tile/weight-tile.component.tsx:7:20[39m[22m
+[90mTS2307: [39mCannot find module './weight-tile.scss' or its corresponding type declarations.
+  [0m [90m  5 |[39m [36mimport[39m { useVitalsAndBiometrics[33m,[39m useConceptUnits } [36mfrom[39m [32m'../../common'[39m[33m;[39m
+   [90m  6 |[39m [36mimport[39m { type [33mConfigObject[39m } [36mfrom[39m [32m'../../config-schema'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m  7 |[39m [36mimport[39m styles [36mfrom[39m [32m'./weight-tile.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m  8 |[39m
+   [90m  9 |[39m [36minterface[39m [33mWeightTileInterface[39m {
+   [90m 10 |[39m   patientUuid[33m:[39m string[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/vitals-and-biometrics-header/vitals-header-item.component.tsx:5:20[39m[22m
+[90mTS2307: [39mCannot find module './vitals-header-item.scss' or its corresponding type declarations.
+  [0m [90m 3 |[39m [36mimport[39m { useTranslation } [36mfrom[39m [32m'react-i18next'[39m[33m;[39m
+   [90m 4 |[39m [36mimport[39m type { [33mObservationInterpretation[39m } [36mfrom[39m [32m'../common'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m styles [36mfrom[39m [32m'./vitals-header-item.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 6 |[39m
+   [90m 7 |[39m [36minterface[39m [33mVitalsHeaderItemProps[39m {
+   [90m 8 |[39m   interpretation[33m?[39m[33m:[39m [33mObservationInterpretation[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/vitals-biometrics-form/vitals-biometrics-form.workspace.tsx:48:20[39m[22m
+[90mTS2307: [39mCannot find module './vitals-biometrics-form.scss' or its corresponding type declarations.
+  [0m [90m 46 |[39m [36mimport[39m { [33mVitalsAndBiometricsFormSchema[39m[33m,[39m type [33mVitalsBiometricsFormData[39m } [36mfrom[39m [32m'./schema'[39m[33m;[39m
+   [90m 47 |[39m [36mimport[39m [33mVitalsAndBiometricsInput[39m [36mfrom[39m [32m'./vitals-biometrics-input.component'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 48 |[39m [36mimport[39m styles [36mfrom[39m [32m'./vitals-biometrics-form.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 49 |[39m
+   [90m 50 |[39m [36minterface[39m [33mVitalsAndBiometricsFormProps[39m [36mextends[39m [33mDefaultPatientWorkspaceProps[39m {
+   [90m 51 |[39m   formContext[33m:[39m [32m'creating'[39m [33m|[39m [32m'editing'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/vitals-biometrics-form/vitals-biometrics-form.workspace.tsx:292:53[39m[22m
+[90mTS2322: [39mType '{ className: any; type: string; }' is not assignable to type 'IntrinsicAttributes & ButtonSkeletonProps'.
+  Property 'type' does not exist on type 'IntrinsicAttributes & ButtonSkeletonProps'.
+  [0m [90m 290 |[39m         [33m<[39m[33mButtonSet[39m className[33m=[39m{isTablet [33m?[39m styles[33m.[39mtablet [33m:[39m styles[33m.[39mdesktop}[33m>[39m
+   [90m 291 |[39m           [33m<[39m[33mButtonSkeleton[39m className[33m=[39m{styles[33m.[39mbutton} [33m/[39m[33m>[39m
+  [31m[1m>[22m[39m[90m 292 |[39m           [33m<[39m[33mButtonSkeleton[39m className[33m=[39m{styles[33m.[39mbutton} type[33m=[39m[32m"submit"[39m [33m/[39m[33m>[39m
+   [90m     |[39m                                                     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 293 |[39m         [33m<[39m[33m/[39m[33mButtonSet[39m[33m>[39m
+   [90m 294 |[39m       [33m<[39m[33m/[39m[33mForm[39m[33m>[39m
+   [90m 295 |[39m     )[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/vitals-biometrics-form/vitals-biometrics-form.workspace.tsx:598:60[39m[22m
+[90mTS2322: [39mType '(closeWorkspaceOptions?: CloseWorkspaceOptions) => void' is not assignable to type 'MouseEventHandler<HTMLButtonElement>'.
+  Types of parameters 'closeWorkspaceOptions' and 'event' are incompatible.
+    Type 'MouseEvent<HTMLButtonElement, MouseEvent>' has no properties in common with type 'CloseWorkspaceOptions'.
+  [0m [90m 596 |[39m
+   [90m 597 |[39m       [33m<[39m[33mButtonSet[39m className[33m=[39m{isTablet [33m?[39m styles[33m.[39mtablet [33m:[39m styles[33m.[39mdesktop}[33m>[39m
+  [31m[1m>[22m[39m[90m 598 |[39m         [33m<[39m[33mButton[39m className[33m=[39m{styles[33m.[39mbutton} kind[33m=[39m[32m"secondary"[39m onClick[33m=[39m{closeWorkspace}[33m>[39m
+   [90m     |[39m                                                            [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 599 |[39m           {t([32m'discard'[39m[33m,[39m [32m'Discard'[39m)}
+   [90m 600 |[39m         [33m<[39m[33m/[39m[33mButton[39m[33m>[39m
+   [90m 601 |[39m         [33m<[39m[33mButton[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/vitals-biometrics-form/vitals-biometrics-input.component.tsx:9:20[39m[22m
+[90mTS2307: [39mCannot find module './vitals-biometrics-input.scss' or its corresponding type declarations.
+  [0m [90m  7 |[39m [36mimport[39m { useLayoutType[33m,[39m [33mResponsiveWrapper[39m } [36mfrom[39m [32m'@openmrs/esm-framework'[39m[33m;[39m
+   [90m  8 |[39m [36mimport[39m { generatePlaceholder } [36mfrom[39m [32m'../common'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m styles [36mfrom[39m [32m'./vitals-biometrics-input.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 10 |[39m [36mimport[39m { type [33mVitalsBiometricsFormData[39m } [36mfrom[39m [32m'./schema'[39m[33m;[39m
+   [90m 11 |[39m
+   [90m 12 |[39m type fieldId [33m=[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/vitals-biometrics-form/vitals-biometrics-input.component.tsx:151:31[39m[22m
+[90mTS2322: [39mType '(event: React.ChangeEvent<HTMLInputElement>) => void' is not assignable to type '(event: MouseEvent<HTMLButtonElement, MouseEvent>, state: { value: string | number; direction: string; }) => void'.
+  Types of parameters 'event' and 'event' are incompatible.
+    Type 'MouseEvent<HTMLButtonElement, MouseEvent>' is not assignable to type 'ChangeEvent<HTMLInputElement>'.
+      Types of property 'target' are incompatible.
+        Type 'EventTarget' is not assignable to type 'EventTarget & HTMLInputElement'.
+          Type 'EventTarget' is missing the following properties from type 'HTMLInputElement': accept, align, alt, autocomplete, and 338 more.
+  [0m [90m 149 |[39m                               name[33m=[39m{fieldProperty[33m.[39mname}
+   [90m 150 |[39m                               onBlur[33m=[39m{() [33m=>[39m handleFocusChange([36mfalse[39m)}
+  [31m[1m>[22m[39m[90m 151 |[39m                               onChange[33m=[39m{(event[33m:[39m [33mReact[39m[33m.[39m[33mChangeEvent[39m[33m<[39m[33mHTMLInputElement[39m[33m>[39m) [33m=>[39m
+   [90m     |[39m                               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 152 |[39m                                 checkValidity(event[33m.[39mtarget[33m.[39mvalue[33m,[39m onChange)
+   [90m 153 |[39m                               }
+   [90m 154 |[39m                               onFocus[33m=[39m{() [33m=>[39m handleFocusChange([36mtrue[39m)}[0m
+
+[1m[31mERROR[39m[22m in [1msrc/vitals/paginated-vitals.component.tsx:17:20[39m[22m
+[90mTS2307: [39mCannot find module './paginated-vitals.scss' or its corresponding type declarations.
+  [0m [90m 15 |[39m [36mimport[39m type { [33mVitalsTableHeader[39m[33m,[39m [33mVitalsTableRow[39m } [36mfrom[39m [32m'./types'[39m[33m;[39m
+   [90m 16 |[39m [36mimport[39m { [33mVitalsAndBiometricsActionMenu[39m } [36mfrom[39m [32m'../components/action-menu/vitals-biometrics-action-menu.component'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m styles [36mfrom[39m [32m'./paginated-vitals.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 18 |[39m
+   [90m 19 |[39m [36minterface[39m [33mPaginatedVitalsProps[39m {
+   [90m 20 |[39m   isPrinting[33m?[39m[33m:[39m boolean[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/vitals/paginated-vitals.component.tsx:102:9[39m[22m
+[90mTS2322: [39mType '(cellA: any, cellB: any, { key, sortDirection }: { key: string; sortDirection: "ASC" | "DESC" | "NONE"; }) => void' is not assignable to type '(cellA: DataTableCell<any>, cellB: DataTableCell<any>, sortRowOptions: { sortDirection: DataTableSortState; sortStates: Record<DataTableSortState, DataTableSortState>; locale: string; }) => number'.
+  Types of parameters '__2' and 'sortRowOptions' are incompatible.
+    Property 'key' is missing in type '{ sortDirection: DataTableSortState; sortStates: Record<DataTableSortState, DataTableSortState>; locale: string; }' but required in type '{ key: string; sortDirection: "ASC" | "DESC" | "NONE"; }'.
+  [0m [90m 100 |[39m         rows[33m=[39m{rows}
+   [90m 101 |[39m         size[33m=[39m{isTablet [33m?[39m [32m'lg'[39m [33m:[39m [32m'sm'[39m}
+  [31m[1m>[22m[39m[90m 102 |[39m         sortRow[33m=[39m{handleSorting}
+   [90m     |[39m         [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 103 |[39m         useZebraStyles
+   [90m 104 |[39m       [33m>[39m
+   [90m 105 |[39m         {({ rows[33m,[39m headers[33m,[39m getTableProps[33m,[39m getHeaderProps }) [33m=>[39m ([0m
+
+[1m[31mERROR[39m[22m in [1msrc/vitals/paginated-vitals.component.tsx:111:82[39m[22m
+[90mTS2339: [39mProperty 'isSortable' does not exist on type 'DataTableHeader'.
+  [0m [90m 109 |[39m                 [33m<[39m[33mTableRow[39m[33m>[39m
+   [90m 110 |[39m                   {headers[33m.[39mmap((header) [33m=>[39m (
+  [31m[1m>[22m[39m[90m 111 |[39m                     [33m<[39m[33mTableHeader[39m {[33m...[39mgetHeaderProps({ header[33m,[39m isSortable[33m:[39m header[33m.[39misSortable })} key[33m=[39m{header[33m.[39mkey}[33m>[39m
+   [90m     |[39m                                                                                  [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 112 |[39m                       {header[33m.[39mheader[33m?[39m[33m.[39mcontent [33m?[39m[33m?[39m header[33m.[39mheader}
+   [90m 113 |[39m                     [33m<[39m[33m/[39m[33mTableHeader[39m[33m>[39m
+   [90m 114 |[39m                   ))}[0m
+
+[1m[31mERROR[39m[22m in [1msrc/vitals/paginated-vitals.component.tsx:112:39[39m[22m
+[90mTS2339: [39mProperty 'content' does not exist on type 'ReactNode'.
+  Property 'content' does not exist on type 'string'.
+  [0m [90m 110 |[39m                   {headers[33m.[39mmap((header) [33m=>[39m (
+   [90m 111 |[39m                     [33m<[39m[33mTableHeader[39m {[33m...[39mgetHeaderProps({ header[33m,[39m isSortable[33m:[39m header[33m.[39misSortable })} key[33m=[39m{header[33m.[39mkey}[33m>[39m
+  [31m[1m>[22m[39m[90m 112 |[39m                       {header[33m.[39mheader[33m?[39m[33m.[39mcontent [33m?[39m[33m?[39m header[33m.[39mheader}
+   [90m     |[39m                                       [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 113 |[39m                     [33m<[39m[33m/[39m[33mTableHeader[39m[33m>[39m
+   [90m 114 |[39m                   ))}
+   [90m 115 |[39m                   [33m<[39m[33mTableHeader[39m aria[33m-[39mlabel[33m=[39m{t([32m'actions'[39m[33m,[39m [32m'Actions'[39m)} [33m/[39m[33m>[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/vitals/print/print.component.tsx:4:20[39m[22m
+[90mTS2307: [39mCannot find module './print.scss' or its corresponding type declarations.
+  [0m [90m 2 |[39m [36mimport[39m { useTranslation } [36mfrom[39m [32m'react-i18next'[39m[33m;[39m
+   [90m 3 |[39m [36mimport[39m { interpolateUrl[33m,[39m useConfig[33m,[39m useSession } [36mfrom[39m [32m'@openmrs/esm-framework'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 4 |[39m [36mimport[39m styles [36mfrom[39m [32m'./print.scss'[39m[33m;[39m
+   [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 5 |[39m
+   [90m 6 |[39m [36minterface[39m [33mPrintComponentProps[39m {
+   [90m 7 |[39m   subheader[33m:[39m string[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1msrc/vitals/vitals-chart.component.tsx:9:20[39m[22m
+[90mTS2307: [39mCannot find module './vitals-chart.scss' or its corresponding type declarations.
+  [0m [90m  7 |[39m [36mimport[39m { type [33mConfigObject[39m } [36mfrom[39m [32m'../config-schema'[39m[33m;[39m
+   [90m  8 |[39m [36mimport[39m { withUnit[33m,[39m type [33mPatientVitalsAndBiometrics[39m } [36mfrom[39m [32m'../common'[39m[33m;[39m
+  [31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m styles [36mfrom[39m [32m'./vitals-chart.scss'[39m[33m;[39m
+   [90m    |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 10 |[39m
+   [90m 11 |[39m [36minterface[39m [33mVitalsChartProps[39m {
+   [90m 12 |[39m   conceptUnits[33m:[39m [33mMap[39m[33m<[39m[33mstring[39m[33m,[39m string[33m>[39m[33m;[39m[0m
+
+webpack 5.94.0 compiled with [1m[31m50 errors[39m[22m in 19002 ms
